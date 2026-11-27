@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "70274459089",
+    "project_id": "agritrack-ce704",
+    "storage_bucket": "agritrack-ce704.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:70274459089:android:38cde16c03efd0b363acf0",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyfknHMNDcEj0VIYmZ-Mu3xug1MWT1SZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

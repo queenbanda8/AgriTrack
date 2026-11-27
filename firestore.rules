@@ -1,0 +1,43 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owner(uid) { return request.auth != null && request.auth.uid == uid; }
+    function validSeason(d) {
+      return d.seasonName is string && d.seasonName.size() > 0
+        && d.farmName is string && d.farmName.size() > 0
+        && d.location is string && d.location.size() > 0
+        && d.fieldSize is number && d.fieldSize > 0
+        && d.crop in ['Maize', 'Rice'];
+    }
+    function validExpense(d) {
+      return d.category in ['Land Preparation','Seeds','Fertilizer','Pesticides','Labour','Transport','Other']
+        && d.amount is number && d.amount > 0 && d.date is timestamp;
+    }
+    function validHarvest(d) {
+      return d.quantity is number && d.quantity > 0 && d.unit in ['Kilograms','Bags'];
+    }
+    function validSale(d) {
+      return d.quantitySold is number && d.quantitySold > 0
+        && d.pricePerUnit is number && d.pricePerUnit > 0 && d.date is timestamp;
+    }
+    match /users/{uid} {
+      allow read, create, update, delete: if owner(uid);
+      match /seasons/{seasonId} {
+        allow read, delete: if owner(uid);
+        allow create, update: if owner(uid) && validSeason(request.resource.data);
+        match /expenses/{id} {
+          allow read, delete: if owner(uid);
+          allow create, update: if owner(uid) && validExpense(request.resource.data);
+        }
+        match /harvests/{id} {
+          allow read, delete: if owner(uid);
+          allow create, update: if owner(uid) && validHarvest(request.resource.data);
+        }
+        match /sales/{id} {
+          allow read, delete: if owner(uid);
+          allow create, update: if owner(uid) && validSale(request.resource.data);
+        }
+      }
+    }
+  }
+}

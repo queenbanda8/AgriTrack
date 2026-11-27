@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- White rounded card surface matching splash screen Surface -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,30h48v48c0,9.941 -8.059,18 -18,18h-12c-9.941,0 -18,-8.059 -18,-18z"/>
+
+    <!-- Green Eco leaf symbol matching splash screen Icon -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M54,40c-5.523,0 -10,4.477 -10,10 c0,2.356 0.824,4.522 2.189,6.234L43,58.314l2.121,2.121l2.08,-2.079C48.91,58.825 51.37,59.5 54,59.5 c5.523,0 10,-4.477 10,-10 S59.523,40 54,40z M54,57 c-3.86,0 -7,-3.14 -7,-7 s3.14,-7 7,-7 s7,3.14 7,7 S57.86,57 54,57z M57.75,47.5 c-0.69,0 -1.25,0.56 -1.25,1.25 c0,0.32 0.12,0.61 0.32,0.83 l-4.32,4.32 l-1.57,-1.57 l-1.06,1.06 l2.57,2.57 l5.52,-5.52 c0.2,-0.22 0.32,-0.51 0.32,-0.83 C59,48.06 58.44,47.5 57.75,47.5z"/>
+</vector>

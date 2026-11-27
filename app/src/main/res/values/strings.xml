@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AgriTrack</string>
+    <string name="err_blank_fields">Please fill in all required fields.</string>
+    <string name="err_invalid_phone">Please enter a valid 10-digit Malawian mobile number.</string>
+    <string name="err_passwords_differ">Passwords do not match.</string>
+    <string name="err_phone_registered">This phone number is already registered.</string>
+    <string name="err_login_blank">Please enter your phone/email and password.</string>
+    <string name="err_login_invalid">Incorrect phone number or password.</string>
+</resources>
